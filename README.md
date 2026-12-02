@@ -10,7 +10,6 @@ Un atelier de diagnostic radio et réseau associant acquisition Android native, 
 
 [Signaler un problème / Report an issue](https://github.com/Nikoju1977/RF-Metrology-Pro/issues)
 
-> [Insérer ici un GIF de démonstration / Insert demo GIF here]
 
 [English overview](#english-overview) · [Documentation technique](#documentation-technique-fr) · [Roadmap](#roadmap--contribution)
 
@@ -95,3 +94,8 @@ Document a device-specific permission or measurement limitation without publishi
 ## Licence & auteur / License & author
 
 **© 2026 Studio Niko Design — [Nikoju1977](https://github.com/Nikoju1977).** Original contributions are subject to the existing [copyright notice](LICENSE.md), all rights reserved; public source access does not constitute an open-source license. Third-party components retain their own licenses. No license changes are made by this README.
+
+## Contrôle continu de la révision
+
+Contrôle léger systématique sur chaque révision main et PR : tests Java et web existants, sans SDK Android, sans génération ni publication d'APK. Ne valide pas l'étalonnage ni les mesures radio réelles.
+Les résultats sont consultables dans [GitHub Actions](https://github.com/Nikoju1977/RF-Metrology-Pro/actions). La réussite du contrôle ne constitue pas une qualification complète.
